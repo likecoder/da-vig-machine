@@ -1,0 +1,18 @@
+维吉尼亚密码机测试文件
+
+这是一个用于测试维吉尼亚密码机的示例文本文件。
+
+Hello, World! This is a test message.
+
+The quick brown fox jumps over the lazy dog.
+
+12345 !@#$% 测试中文
+
+Vigenère cipher is a method of encrypting alphabetic text by using a series of interwoven Caesar ciphers.
+
+Key features:
+- Multiple substitution alphabets
+- Polyalphabetic substitution
+- More secure than simple Caesar cipher
+
+测试完成！
